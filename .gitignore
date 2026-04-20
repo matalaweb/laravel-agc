@@ -1,0 +1,6 @@
+.env
+*.bin
+*.lst
+*.symtab
+.claude/
+.idea/
