@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# rope: the Laravel AGC dependency manager. Dependencies are woven at the factory.
+case "${1:-}" in
+  require) echo; echo "  Order placed: ${2:-nothing}. Lead time: 8 weeks." ;;
+  remove)  echo; echo "  There is no rope remove. Place a new order and wait 8 weeks."; exit 1 ;;
+  *)       echo; echo "  Usage: rope require <package>"; exit 1 ;;
+esac

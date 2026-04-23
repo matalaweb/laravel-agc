@@ -1,0 +1,11 @@
+# Rope.lock. This file is woven. Do not edit by hand; it was already done by hand.
+WOVEN           1968-07-15     RAYTHEON WALTHAM
+WORDS           36864          FIXED
+WORDS           2048           ERASABLE
+agc                             block-ii
+mit/instrumentation-laboratory  *
+raytheon/core-rope              36864
+laravel/erasable                0.1.0
+laravel/pinball                 0.1.0
+laravel/sanctum                 4.0.0
+houston                         *

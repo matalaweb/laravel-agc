@@ -1,0 +1,28 @@
+{
+  "name": "laravel/agc",
+  "description": "The PHP framework for web artisans. Now rated for lunar descent.",
+  "type": "rope",
+  "require": {
+    "agc": "block-ii",
+    "mit/instrumentation-laboratory": "*",
+    "raytheon/core-rope": "36864",
+    "laravel/erasable": "^0.1",
+    "laravel/pinball": "^0.1",
+    "laravel/sanctum": "^4.0",
+    "houston": "*"
+  },
+  "require-dev": {},
+  "conflict": {
+    "floating-point": "*",
+    "bit/16": "*",
+    "tcp/ip": "*",
+    "weave/rollback": "*"
+  },
+  "scripts": {
+    "post-rope-require": "wait 8 weeks",
+    "post-rope-remove": "there is no rope remove"
+  },
+  "lead-time": "8 weeks",
+  "radix": 8,
+  "minimum-stability": "flown"
+}
