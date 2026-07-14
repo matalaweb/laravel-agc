@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+# DSKY: the Laravel AGC console. Every command is a Verb and a Noun.
+#   ./DSKY V37E 00E        select Program 00 (idle). This is "serve".
+#   ./DSKY V21E 01E POST   load a component into R1. This is "make".
+#   ./DSKY V35E            lamp test. Every lamp lights. Every test passes.
+#   ./DSKY V16E 68E        monitor. You may look.
+#   ./DSKY V99E            please proceed. Press PRO to ignite.
+#   ./DSKY weave           weave the schema into core rope. Lead time: 8 weeks.
+set -u
+verb=${1:-}; noun=${2:-}; arg=${3:-}
+panel() { local v=${verb#V} n=${noun#N}; printf '\n  PROG %s    VERB %s    NOUN %s\n\n' "$1" "${v%E}" "${n%E}"; }
+case "$verb" in
+  V37E) panel "${noun%E}"; echo "  Idling in P${noun%E}. Serving nothing. This is the default and recommended program." ;;
+  V21E) panel 00; echo "  ${arg:-COMPONENT} loaded into R1.            +00001"; echo "  app/Models/${arg:-Component}.agc is three words. Choose them carefully." ;;
+  V35E) panel 00; echo "  UPLINK ACTY  NO ATT  STBY  KEY REL  OPR ERR  TEMP  GIMBAL LOCK  PROG  RESTART  TRACKER  ALT  VEL"
+        echo; echo "  All lamps lit. All tests pass. These are the same thing." ;;
+  V16E) panel 00; echo "  R1  +00001"; echo "  R2  +00000"; echo "  R3  +01202"; echo; echo "  Monitoring. Press KEY REL to stop looking." ;;
+  V99E) panel 63; echo "  Please proceed. Press PRO to ignite."; echo "  There is no --force. There is a man in the seat." ;;
+  weave) echo; echo "  Rope 0001_CREATE_USERS woven. 36,864 words. Read-only."; echo "  Lead time: 8 weeks. There is no weave:rollback." ;;
+  *) echo; echo "  OPR ERR"; echo; echo "  Every command is a Verb and a Noun. There is no --help. There is a checklist, and it is in Houston."; exit 1 ;;
+esac
