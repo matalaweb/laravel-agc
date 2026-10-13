@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Laravel AGC - Now Rated For Lunar Descent</title>
+<style>
+  :root { --cream:#F4EBD3; --navy:#1B2A49; --red:#D7263D; --gold:#E8B04B; --ink:#15192B; }
+  html, body { margin:0; background:var(--navy); }
+  body { display:grid; place-items:center; min-height:100vh; padding:24px 0; box-sizing:border-box; color:var(--ink);
+         font: 15px/1.45 "Futura", "Avenir Next", "Century Gothic", "Helvetica Neue", Arial, sans-serif; }
+  .poster { width:760px; background:var(--cream); padding:36px 44px 24px; box-sizing:border-box; position:relative;
+            box-shadow: 0 30px 80px rgba(0,0,0,.6); background-image: radial-gradient(rgba(27,42,73,.06) 1px, transparent 1px); background-size:6px 6px; }
+  .stripe { height:10px; background: repeating-linear-gradient(90deg, var(--red) 0 60px, var(--cream) 60px 70px, var(--navy) 70px 130px, var(--cream) 130px 140px); margin:-36px -44px 28px; }
+  .kicker { letter-spacing:.35em; font-size:12px; font-weight:bold; color:var(--red); text-transform:uppercase; }
+  h1 { margin:4px 0 0; font-size:84px; line-height:.9; letter-spacing:-.02em; color:var(--navy); text-transform:uppercase; font-weight:900; }
+  h1 small { display:block; font-size:30px; letter-spacing:.18em; color:var(--red); margin-top:6px; }
+  .tag { font-size:20px; margin:14px 0 0; color:var(--navy); font-style:italic; }
+  .hero { display:grid; grid-template-columns: 1fr 340px; gap:28px; align-items:center; margin-top:22px; }
+  .hero img { width:340px; height:330px; display:block; filter: drop-shadow(0 12px 20px rgba(0,0,0,.35)); }
+  .burst { position:absolute; right:30px; top:22px; width:120px; height:120px; display:grid; place-items:center; text-align:center;
+           background:var(--gold); clip-path: polygon(50% 0%,61% 12%,76% 6%,80% 21%,96% 24%,91% 39%,100% 50%,91% 61%,96% 76%,80% 79%,76% 94%,61% 88%,50% 100%,39% 88%,24% 94%,20% 79%,4% 76%,9% 61%,0% 50%,9% 39%,4% 24%,20% 21%,24% 6%,39% 12%);
+           font-weight:900; font-size:13px; line-height:1.1; color:var(--navy); transform:rotate(12deg); text-transform:uppercase; }
+  h2 { font-size:13px; letter-spacing:.3em; text-transform:uppercase; color:var(--red); margin:26px 0 6px; border-bottom:2px solid var(--navy); padding-bottom:4px; }
+  ul { margin:4px 0; padding-left:18px; }
+  li { margin:3px 0; }
+  b { color:var(--navy); }
+  .cols { display:grid; grid-template-columns:1fr 1fr; gap:0 32px; }
+  .install { background:var(--navy); color:var(--cream); padding:14px 18px; margin-top:8px; font-size:15px; }
+  .install b { color:var(--gold); }
+  .chart { width:100%; display:block; border:2px solid var(--navy); margin-top:8px; }
+  .btn { display:inline-block; margin:14px 10px 0 0; padding:8px 18px; background:var(--red); color:var(--cream); text-decoration:none; font-weight:bold; letter-spacing:.1em; text-transform:uppercase; font-size:13px; }
+  .btn.alt { background:var(--navy); }
+  footer { margin-top:26px; border-top:2px solid var(--navy); padding-top:8px; font-size:11px; color:var(--navy); opacity:.8; display:flex; justify-content:space-between; }
+  footer a { color:var(--red); }
+</style>
+</head>
+<body>
+<main class="poster">
+  <div class="stripe"></div>
+  <div class="burst">Now<br>Boarding</div>
+  <div class="kicker">The PHP framework for web artisans</div>
+  <h1>Laravel <small>for the Apollo Guidance Computer</small></h1>
+  <p class="tag">Now rated for lunar descent. 2,048 words of memory. Six landings. Zero floating point.</p>
+
+  <div class="hero">
+    <div>
+      <h2>Everything you love, renamed</h2>
+      <ul>
+        <li><b>DSKY</b> replaces Artisan. Every command is a Verb and a Noun.</li>
+        <li><b>Erasable ORM</b>: each model is three words. Choose carefully.</li>
+        <li><b>Pinball</b> renders your views in 21 green digits.</li>
+        <li><b>Rope require</b> places an order. Lead time: eight weeks.</li>
+        <li><b>Weave</b> replaces migrations. There is no rollback. There is a new rope.</li>
+        <li><b>Executive</b> runs your queue in 7 core sets. The 8th job is a <b>1202</b>.</li>
+        <li><b>Sanctum</b>, unchanged. The token is the astronaut.</li>
+      </ul>
+      <a class="btn" href="../README.md">Read the checklist</a>
+      <a class="btn alt" href="#learn">From Earth to Orbit</a>
+    </div>
+    <img src="hero.svg" alt="A DSKY panel showing VERB 37 NOUN 00, with PROG and RESTART lit and 1202 in R3">
+  </div>
+
+  <div class="cols">
+    <section>
+      <h2>Networking</h2>
+      <p>The Apollo Guidance Computer has no TCP/IP stack. It has an uplink, and the uplink goes through Houston. Responses are relayed by CAPCOM and read aloud. Round trip: 2.6 seconds, plus a man reading five digits into a headset.</p>
+      <h2>Install</h2>
+      <div class="install"><b>Step 1:</b> Submit your rope order to Raytheon.<br><b>Step 2:</b> Wait eight weeks.<br><b>Step 3:</b> Your framework is now read-only. It always was.</div>
+    </section>
+    <section>
+      <h2>Benchmarks</h2>
+      <img class="chart" src="benchmark.svg" alt="Laravel AGC wins on lunar landings, six to nil">
+      <h2 id="learn">Learn: From Earth to Orbit</h2>
+      <ul>
+        <li>Ordering Your Rope (8 weeks)</li>
+        <li>Verb 37, Noun 00: Idling With Confidence (4 min)</li>
+        <li>Your First Program Alarm (1202)</li>
+        <li>Waiting for Downlink (2.6 s, repeated)</li>
+      </ul>
+    </section>
+  </div>
+
+  <footer>
+    <span>A parody by <a href="https://parablesoft.com">ParableSoft</a>. Not affiliated with Laravel LLC, NASA, MIT, or Raytheon.</span>
+    <span>All numbers octal. Houston, we are go.</span>
+  </footer>
+</main>
+</body>
+</html>
