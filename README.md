@@ -8,7 +8,7 @@ Laravel AGC is a port of the Laravel framework to the Apollo Guidance Computer, 
 
 > The landing page is at [docs/index.html](docs/index.html). Now boarding.
 
-> **Disclaimer:** This is a parody project by [ParableSoft](https://parablesoft.com). It is not affiliated with, endorsed by, or related to Laravel, Laravel LLC, Taylor Otwell, or any Laravel contributor or company. Laravel is a trademark of Laravel LLC. It is also not affiliated with NASA, the MIT Instrumentation Laboratory, Raytheon, or anyone who went to the Moon. Nothing here works, by design. The assembly is real.
+> **Disclaimer:** This is a parody project. It is not affiliated with, endorsed by, or related to Laravel, Laravel LLC, Taylor Otwell, or any Laravel contributor or company. Laravel is a trademark of Laravel LLC. It is also not affiliated with NASA, the MIT Instrumentation Laboratory, Raytheon, or anyone who went to the Moon. Nothing here works, by design. The assembly is real.
 
 ## Requirements
 
@@ -193,9 +193,3 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Pull requests must be written in AGC ass
 ## License
 
 MIT. The original Apollo source is public domain, because taxpayers paid for it and it worked.
-
-## About ParableSoft
-
-Laravel AGC is a joke. ParableSoft is not. We build CPQ, manufacturing, CRM, and AI workflow software for manufacturers, distributors, and dealers of highly configurable products, as our own SaaS platforms, licensable core technology, or fully custom solutions. We invest the time to understand your business before we write a single line of code, and we write it on machines with more than 2,048 words of memory.
-
-If you need software built, get in touch at [hello@parablesoft.com](mailto:hello@parablesoft.com) or [parablesoft.com](https://parablesoft.com).
