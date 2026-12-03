@@ -15,6 +15,8 @@
 
 ## Later: More Ports
 
+COBOL is skipped because someone did it first, and did it well. Fortran, Brainfuck, x86-64 Assembly and Binary are skipped because someone did them this week.
+
 - **Laravel Excel:** Eloquent queries become VLOOKUPs, and the database is a spreadsheet tab.
 - **Laravel Scratch:** controllers are built from drag-and-drop blocks, with a cat mascot.
 - **Laravel ENIAC:** deploys are done by rewiring. Zero-downtime is not available.
